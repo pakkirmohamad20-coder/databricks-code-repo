@@ -1,2 +1,2 @@
 # databricks-code-repo
-Databricks
+Repo to maintain the Databricks notebook and other objects
